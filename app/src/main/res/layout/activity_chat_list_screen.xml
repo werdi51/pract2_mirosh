@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Chat_list_screen"
+    android:orientation="vertical"
+    >
+
+    <androidx.appcompat.widget.AppCompatImageButton
+        android:id="@+id/start"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="24dp"
+        android:src="@drawable/obsing"
+        android:layout_marginBottom="20px"/>
+
+
+    <ScrollView
+    android:layout_height="140dp"
+    android:layout_width="match_parent">
+
+
+    <LinearLayout
+    android:orientation="vertical"
+    android:layout_height="wrap_content"
+    android:layout_width="match_parent">
+
+
+    <LinearLayout
+    android:layout_height="56dp"
+    android:layout_width="match_parent">
+
+    <TextView
+        android:textColor="@color/white"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:layout_marginLeft="20dp"
+        android:text="Lucifer"/>
+
+</LinearLayout>
+
+    <LinearLayout
+        android:layout_height="1dp"
+        android:layout_width="match_parent"
+        android:background="@color/blue"/>
+
+
+    <LinearLayout
+    android:layout_height="56dp"
+    android:layout_width="match_parent">
+
+    <TextView
+        android:textColor="@color/white"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:layout_marginLeft="20dp"
+        android:text="The Witcher"/>
+
+</LinearLayout>
+
+    <LinearLayout
+        android:layout_height="1dp"
+        android:layout_width="match_parent"
+        android:background="@color/blue"/>
+
+
+    <LinearLayout
+    android:layout_height="56dp"
+    android:layout_width="match_parent">
+
+    <TextView
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+
+
+        android:layout_width="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:layout_marginLeft="20dp"
+        android:text="Lost"/>
+
+</LinearLayout>
+
+    <LinearLayout
+        android:layout_height="1dp"
+        android:layout_width="match_parent"
+        android:background="@color/blue"/>
+
+
+    <LinearLayout
+    android:layout_height="56dp"
+    android:layout_width="match_parent">
+
+    <TextView
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+
+        android:layout_width="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:layout_marginLeft="20dp"
+        android:text="The Magicans"/>
+
+</LinearLayout>
+
+</LinearLayout>
+
+</ScrollView>
+</LinearLayout>
